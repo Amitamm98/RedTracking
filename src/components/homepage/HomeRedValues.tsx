@@ -54,7 +54,7 @@ const HomeRedValues = () => {
                     </p>
                   </div>
                 </div>
-                <div className="size-3 rounded-full bg-primary absolute -top-[6px] group-hover:animate-dot-path"></div>
+                <div className="size-3 rounded-full bg-primary absolute top-[20px] "></div>
               </div>
               <p className="font-kindsans-medium text-white text-center w-[60%] flex justify-center">
                 {value.name}

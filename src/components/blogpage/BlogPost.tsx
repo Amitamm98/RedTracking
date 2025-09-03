@@ -75,7 +75,7 @@ const BlogPost = () => {
         <Markdown
           rehypePlugins={[rehypeRaw]}
           components={{
-            h3: ({ node, children, ...props }) => {
+            h3: ({  children, ...props }) => {
               // Split the heading text by words
               const text = children?.toString() || "";
               const words = text.split(" ");
@@ -97,13 +97,13 @@ const BlogPost = () => {
                 </h3>
               );
             },
-            p: ({ node, ...props }) => (
+            p: ({  ...props }) => (
               <p
                 className="text-[#F5F5F5] my-4 font-kindsans-regular text-lg leading-relaxed"
                 {...props}
               />
             ),
-            img: ({ node, src, alt, ...props }) => (
+            img: ({  src, alt, ...props }) => (
               <div className="my-8 relative">
                 <img
                   src={src}

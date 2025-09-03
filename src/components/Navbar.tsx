@@ -244,7 +244,7 @@ const Navbar = () => {
           Client Login
         </PrimaryButton>
         <div
-          className="sm:hidden cursor-pointer"
+          className="sm:hidden cursor-pointer "
           onClick={() => setIsOpen(!isOpen)}
         >
           <img src={hamburger} alt="hamberger" className="" />

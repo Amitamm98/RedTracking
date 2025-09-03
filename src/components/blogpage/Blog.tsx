@@ -9,7 +9,7 @@ type BlogProps = {
 
 const Blog = ({ blog, key }: BlogProps) => {
   const navigate = useNavigate();
-  let url = "https://admin.techqilla.com";
+
   const truncateWords = (text: string, wordLimit: number): string =>
     text.split(" ").slice(0, wordLimit).join(" ") +
     (text.split(" ").length > wordLimit ? " ..." : "");
@@ -21,7 +21,7 @@ const Blog = ({ blog, key }: BlogProps) => {
     >
       <div className="overflow-hidden">
         <img
-          src={`${url}${blog.cover.url}`}
+          src=""
           alt=""
           className="object-cover h-[300px] group-hover:scale-110 transition-all duration-500"
         />
